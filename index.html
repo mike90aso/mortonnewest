@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Morton Medical Management | DOT Physicals & Chiropractic Care - Fort Worth, TX</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Arimo', Arial, sans-serif;
+      background: #f7f8fa;
+      color: #222;
+    }
+    .hero {
+      background: #304254;
+      color: #fff;
+      padding: 40px 0 30px 0;
+      text-align: center;
+      position: relative;
+    }
+    .logo-circle {
+      width: 250px;
+      height: 250px;
+      border-radius: 50%;
+      border: 8px solid #fff;
+      background: #fff;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 4px 24px rgba(30,60,108,0.12);
+      margin: 0 auto 18px auto;
+    }
+    .logo-circle img {
+      width: 75%;
+      height: 75%;
+      object-fit: contain;
+      background: transparent;
+      border: none;
+      box-shadow: none;
+      border-radius: 0;
+      display: block;
+    }
+    .hero h1 {
+      margin: 0 0 10px 0;
+      font-size: 2.5rem;
+      font-weight: 700;
+    }
+    .hero .address {
+      margin: 0 0 10px 0;
+      font-size: 1.1rem;
+      font-weight: 400;
+      letter-spacing: 0.5px;
+    }
+    .hero h2 {
+      margin: 0 0 10px 0;
+      font-size: 1.3rem;
+      font-weight: 400;
+      letter-spacing: 1px;
+    }
+    .hero .cta-row {
+      margin-top: 25px;
+      display: flex;
+      justify-content: center;
+      gap: 18px;
+      flex-wrap: wrap;
+    }
+    .btn-main {
+      background: #f9b233;
+      color: #304254;
+      text-decoration: none;
+      padding: 14px 32px;
+      border-radius: 30px;
+      font-weight: 600;
+      font-size: 1.1rem;
+      transition: background 0.2s;
+      display: inline-block;
+      border: none;
+      cursor: pointer;
+    }
+    .btn-main:hover {
+      background: #f7a000;
+    }
+    .btn-call {
+      background: #fff;
+      color: #304254;
+      border: 2px solid #f9b233;
+      padding: 14px 32px;
+      border-radius: 30px;
+      font-weight: 600;
+      font-size: 1.1rem;
+      text-decoration: none;
+      transition: background 0.2s, color 0.2s;
+      display: inline-block;
+    }
+    .btn-call:hover {
+      background: #f9b233;
+      color: #fff;
+    }
+    .section {
+      max-width: 900px;
+      margin: 40px auto;
+      background: #fff;
+      border-radius: 18px;
+      box-shadow: 0 4px 24px rgba(30,60,108,0.07);
+      padding: 40px 30px;
+    }
+    .section h3 {
+      color: #304254;
+      margin-top: 0;
+      font-size: 1.6rem;
+      font-weight: 600;
+    }
+    .section p {
+      font-size: 1.1rem;
+      line-height: 1.7;
+      margin-bottom: 18px;
+    }
+    .services-list {
+      margin: 0 0 24px 0;
+      padding: 0;
+      list-style: none;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 18px;
+      justify-content: center;
+    }
+    .services-list li {
+      background: #eaf1fb;
+      color: #304254;
+      border-radius: 8px;
+      padding: 12px 20px;
+      font-size: 1.05rem;
+      font-weight: 500;
+      min-width: 220px;
+      text-align: center;
+      box-shadow: 0 2px 8px rgba(30,60,108,0.04);
+    }
+    .bio-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 32px;
+      align-items: center;
+      margin-top: 30px;
+    }
+    .bio-text {
+      flex: 2;
+      min-width: 260px;
+    }
+    .bio-img {
+      flex: 1;
+      min-width: 220px;
+      text-align: center;
+    }
+    .bio-img img {
+      width: 100%;
+      max-width: 260px;
+      border-radius: 16px;
+      box-shadow: 0 4px 24px rgba(30,60,108,0.10);
+      margin-top: 10px;
+    }
+    .highlight {
+      color: #f9b233;
+      font-weight: 700;
+    }
+    .contact-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 32px;
+      align-items: flex-start;
+      margin-top: 30px;
+    }
+    .contact-info {
+      flex: 2;
+      min-width: 260px;
+    }
+    .office-img {
+      flex: 1;
+      min-width: 220px;
+      text-align: center;
+    }
+    .office-img img {
+      width: 100%;
+      max-width: 260px;
+      border-radius: 16px;
+      box-shadow: 0 4px 24px rgba(30,60,108,0.10);
+      margin-top: 10px;
+    }
+    .footer {
+      text-align: center;
+      color: #fff;
+      background: #304254;
+      padding: 18px 0 10px 0;
+      font-size: 1rem;
+      margin-top: 40px;
+      border-radius: 0 0 18px 18px;
+    }
+    @media (max-width: 900px) {
+      .section, .hero {
+        padding-left: 8px;
+        padding-right: 8px;
+      }
+      .bio-row, .contact-row {
+        flex-direction: column;
+        gap: 18px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="hero">
+    <div class="logo-circle">
+      <img src="logo.jpg" alt="Morton Medical Management Logo">
+    </div>
+    <h1>Morton Medical Management</h1>
+    <div class="address">
+      3201 NE Loop 820, Suite 280<br>
+      Fort Worth, TX 76137
+    </div>
+    <h2>DOT Physicals & Chiropractic Care in Fort Worth, TX</h2>
+    <div class="cta-row">
+      <a class="btn-main" href="https://dotphysicalsfast.setmore.com/jayson" target="_blank" rel="noopener">Book Now</a>
+      <a class="btn-call" href="tel:8174034868">Call Now: (817) 403-4868</a>
+    </div>
+  </div>
+
+  <div class="section">
+    <h3>Our Services</h3>
+    <ul class="services-list">
+      <li>DOT Physical $79</li>
+      <li>DOT Breath Alcohol Test $50</li>
+      <li>DOT Drug Test $100</li>
+      <li>Rapid Drug Test $49</li>
+      <li>Chiropractic Care $40-$65</li>
+      <li>Spinal Decompression $49</li>
+      <li>School Sports Physicals for Students $20</li>
+      <li>Personal Injury/Auto Accident/Slip and Fall</li>
+    </ul>
+  </div>
+
+  <div class="section">
+    <h3>About Dr. Morton</h3>
+    <div class="bio-row">
+      <div class="bio-text">
+        <p>
+          <strong>Dr. Jayson Morton, DC</strong> is a dedicated Chiropractor and the proud owner of Morton Medical Management, located in Fort Worth, Texas, where he is also a lifelong local. He graduated from chiropractic school in Los Angeles, California in 2007 and has since built a career rooted in compassion, clinical expertise, and a personalized approach to healthcare.
+        </p>
+        <p>
+          With extensive experience in treating auto accident-related injuries, Dr. Morton is well-versed in pain management and spinal health. He utilizes advanced techniques such as spinal decompression therapy to address lumbar disc injuries and arthritis, aiming to restore mobility and reduce pain naturally. Known for his exceptional customer service, he is deeply committed to the well-being of every patient.
+        </p>
+        <p>
+          Dr. Morton also provides DOT physical exams for CDL license holders, offering efficient, affordable, and timely service with ample parking, including space for large trucks and trailers—conveniently located right off the freeway.
+        </p>
+        <p>
+          Outside the clinic, Dr. Morton is a devoted husband and father of three—one daughter and two sons. He enjoys skiing, dirt biking, camping, hiking, grilling, playing soccer, and watching the Dallas Cowboys. A former recreational athlete himself, his personal journey with back pain led him to discover the life-changing benefits of chiropractic care, which inspired his career and commitment to helping others live healthier, pain-free lives.
+        </p>
+      </div>
+      <div class="bio-img">
+        <img src="family.jpg" alt="Dr. Morton and Family">
+      </div>
+    </div>
+  </div>
+
+  <div class="section">
+    <h3>Contact & Location</h3>
+    <div class="cta-row" style="margin-bottom:18px;">
+      <a class="btn-main" href="https://dotphysicalsfast.setmore.com/jayson" target="_blank" rel="noopener">Book Now</a>
+      <a class="btn-call" href="tel:8174034868">Call Now: (817) 403-4868</a>
+    </div>
+    <div class="contact-row">
+      <div class="contact-info">
+        <p>
+          <strong>Address:</strong><br>
+          3201 NE Loop 820, Suite 280<br>
+          Fort Worth, TX 76137
+        </p>
+        <p>
+          <strong>Phone:</strong> <a href="tel:8174034868" style="color:#304254;text-decoration:underline;">(817) 403-4868</a>
+        </p>
+        <p>
+          <strong>Registry Number:</strong> 8769650790
+        </p>
+      </div>
+      <div class="office-img">
+        <img src="office.jpg" alt="Morton Medical Management Office">
+      </div>
+    </div>
+  </div>
+
+  <div class="footer">
+    &copy; 2024 Morton Medical Management. All rights reserved.
+  </div>
+</body>
+</html>
